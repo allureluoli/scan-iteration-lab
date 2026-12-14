@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-14",
+  "scope": "allowlisted public release candidate in separate Debian directory; existing Python venv",
+  "tests_passed": 42,
+  "warnings": 1,
+  "test_seconds": 24.52,
+  "python_parse": "passed",
+  "known_private_value_scan": "clear",
+  "zip_crc": "passed",
+  "fresh_machine_install": "not verified",
+  "full_reconstruction_rerun": "not performed",
+  "production_changed": false,
+  "code_clone_audit": "not performed"
+}
